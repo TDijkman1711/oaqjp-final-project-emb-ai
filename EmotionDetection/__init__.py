@@ -1,1 +1,1 @@
-from . import sentiment_detection
+from . import emotion_detection
